@@ -1,5 +1,3 @@
-## Week 2
-
 ### Before Second Meeting
 * Read Chapters 2 and 3 (~22 pages.) in JavaScript: The Good Parts. Lots of grammar flows (lines)… can be confusing, applies to other languages.
   - Build out two input fields (alias and url fields) using only JavaScript.
