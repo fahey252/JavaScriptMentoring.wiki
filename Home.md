@@ -14,8 +14,8 @@ Learning the fundamentals of the JavaScript programming language.  Understanding
 * Interested in reading a book?  (JavaScript the Good Parts (172 pages))
 * Interested in doing a project?  (single page application)
 * Figure out a goal and deliverable.
-* Demonstrate the deliverable at a Cardinal meeting.
-* Figure out schedule to meeting once a week for 6 weeks. ( i.e. every Wednesday at lunch)
+* Demonstrate the deliverable at a meeting.
+* Figure out schedule to meeting once a week for 4-6 weeks. ( i.e. every Wednesday at lunch)
 
 ## Recommended What You Will Need Installed or Setup
 * Web browser (Chrome recommended)
@@ -31,3 +31,4 @@ Learning the fundamentals of the JavaScript programming language.  Understanding
 * Functional programming, prototypes, best practices (linting), debugging
 * Breaking things up into files.
 * Having a better idea on how JavaScript works.
+* Understanding asynchronous programming - promises async/await
