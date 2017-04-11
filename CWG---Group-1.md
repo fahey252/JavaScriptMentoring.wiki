@@ -16,16 +16,22 @@ Chapters
   * Chapter 17 - Error Handling and Debugging
   * Chatper 21 - Ajax, Asynchronous programming
   * Chapter 24 - Best Practices
-  * BONUS.
+  * BONUS week?
 
 ## Tools
   * Linting
-  * Project - will do
-  * Demo - will do
+
+# Meetings
+
+## Meeting 1 
+  * Read Chapter 4 - Variables, Scope and Memory of book.
+  * Clone project, have running locally.
+  * Determine what project, what going to build and demo.
 
 ## Links
   * <http://www.laputan.org/mud/>
-  * Refactoring code - link
+  * <Refactoring code - link>
+  * Book: https://drive.google.com/open?id=0BzcZ31PK0bFgOXEwSW9sWVVYSEk
 
 # TODO
   * Email Notes
