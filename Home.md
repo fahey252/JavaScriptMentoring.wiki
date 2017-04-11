@@ -6,7 +6,7 @@ Learning the fundamentals of the JavaScript programming language.  Understanding
 * KISS. Keep it simple stupid. (that means you Fahey)
 
 ## Initial Meeting
-* Find two to three people that are interested and similar experience to do 1 a week for 6 weeks.
+* Find two to three people that are interested and similar experience to do 1 a week for 4-6 weeks.
 * Talk about backgrounds and experience in JavaScript.
 * What looking to learn and get out of the course.
 * Any experience with Git?
